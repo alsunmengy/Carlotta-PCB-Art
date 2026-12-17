@@ -247,6 +247,14 @@
    "proj": 37,
    "gerber": 29,
    "other": 0
+  },
+  {
+   "t": "2026-12-17T09:38:23.179873Z",
+   "date": "2026-12-17",
+   "total": 68,
+   "proj": 38,
+   "gerber": 30,
+   "other": 0
   }
  ],
  "repo": "alsunmengy/Carlotta-PCB-Art"
